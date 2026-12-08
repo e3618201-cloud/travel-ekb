@@ -28,8 +28,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  form.addEventListener('submit', event => {
-    event.preventDefault();
+  form.addEventListener('submit', () => {
+  status.textContent = 'Отправляем заявку...';
+});
     if (!form.checkValidity()) {
       status.textContent = 'Пожалуйста, заполните обязательные поля.';
       status.style.color = '#e05a7a';
