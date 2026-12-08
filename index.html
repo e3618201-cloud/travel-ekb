@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Анна Смирнова — тревел-агент</title>
+<meta name="description" content="Подбор туров, авиабилетов и горящих предложений. Персональный тревел-агент Анна Смирнова.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a href="#home" class="logo">Анна<span>Travel</span></a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#offers">Горящие предложения</a>
+      <a href="#discounts">Скидки</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#order" class="btn btn-small">Заказать тур</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="tagline">Персональный тревел-агент</p>
+        <h1>Путешествия, которые <span class="accent">запоминаются</span></h1>
+        <p class="lead">Подберу тур, авиабилеты и отель под ваш бюджет, даты и стиль отдыха. Экономьте время — я найду лучший вариант среди сотен предложений.</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn">Подобрать тур</a>
+          <a href="#offers" class="btn btn-outline">Горящие предложения</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7+</strong><span>лет в туризме</span></div>
+          <div><strong>500+</strong><span>довольных клиентов</span></div>
+          <div><strong>30+</strong><span>стран в портфолио</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="splash"></div>
+        <h2>Быстрый подбор</h2>
+        <p>Направление, даты, бюджет — и я пришлю варианты в течение рабочего дня.</p>
+        <a href="#order" class="btn btn-full">Оставить заявку</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">Обо мне</h2>
+      <p class="section-sub">Помогаю превращать идеи об отдыхе в продуманные поездки без лишних хлопот.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Кто я</h3>
+          <p>Меня зовут Анна Смирнова. Я тревел-агент и помогаю клиентам выбирать туры, авиабилеты, отели, страховку и трансферы. Работаю с проверенными туроператорами и подбираю варианты под разные бюджеты.</p>
+        </div>
+        <div class="about-card">
+          <h3>Как я работаю</h3>
+          <ul>
+            <li>Уточняю даты, бюджет и пожелания</li>
+            <li>Подбираю 3–5 подходящих вариантов</li>
+            <li>Сравниваю цену, отель, перелёт и условия</li>
+            <li>Помогаю с бронированием и документами</li>
+            <li>Остаюсь на связи во время поездки</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>Почему со мной удобно</h3>
+          <ul>
+            <li>Экономия времени на поиске</li>
+            <li>Честное сравнение вариантов</li>
+            <li>Акции и горящие предложения</li>
+            <li>Поддержка до и во время поездки</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="offers" class="section section-aqua">
+    <div class="container">
+      <h2 class="section-title">Актуальные горящие предложения</h2>
+      <p class="section-sub">Примеры туров и авиабилетов. Наличие и цена меняются — уточняйте актуальность в сообщении.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card-badge">Тур</div>
+          <h3>Турция, Анталья</h3>
+          <p>7 ночей, отель 5*, всё включено, перелёт из Москвы.</p>
+          <div class="price">от 68 900 ₽ <span>/ за двоих</span></div>
+          <a href="#order" class="card-link" data-tour="Турция, Анталья — от 68 900 ₽">Хочу этот вариант</a>
+        </article>
+        <article class="card">
+          <div class="card-badge">Авиабилеты</div>
+          <h3>Дубай</h3>
+          <p>Прямые рейсы, гибкие даты, багаж включён.</p>
+          <div class="price">от 24 500 ₽ <span>/ в одну сторону</span></div>
+          <a href="#order" class="card-link" data-tour="Авиабилеты в Дубай — от 24 500 ₽">Хочу этот вариант</a>
+        </article>
+        <article class="card">
+          <div class="card-badge">Тур</div>
+          <h3>Египет, Хургада</h3>
+          <p>10 ночей, отель у моря, всё включено.</p>
+          <div class="price">от 79 900 ₽ <span>/ за двоих</span></div>
+          <a href="#order" class="card-link" data-tour="Египет, Хургада — от 79 900 ₽">Хочу этот вариант</a>
+        </article>
+        <article class="card">
+          <div class="card-badge">Авиабилеты</div>
+          <h3>Стамбул</h3>
+          <p>Удобное время вылета, пересадка или прямой рейс.</p>
+          <div class="price">от 18 700 ₽ <span>/ в одну сторону</span></div>
+          <a href="#order" class="card-link" data-tour="Авиабилеты в Стамбул — от 18 700 ₽">Хочу этот вариант</a>
+        </article>
+      </div>
+      <p class="note">Цены указаны как пример и зависят от дат, города вылета, авиакомпании и наличия мест.</p>
+    </div>
+  </section>
+
+  <section id="discounts" class="section">
+    <div class="container">
+      <h2 class="section-title">Скидки от туроператоров</h2>
+      <p class="section-sub">Регулярно получаю акционные предложения и помогаю выбрать вариант с лучшей ценой.</p>
+      <div class="discount-grid">
+        <div class="discount">
+          <span class="percent">−15%</span>
+          <h3>Раннее бронирование</h3>
+          <p>Скидки на туры при бронировании заранее.</p>
+        </div>
+        <div class="discount">
+          <span class="percent">−10%</span>
+          <h3>Семейные туры</h3>
+          <p>Специальные условия для семей с детьми.</p>
+        </div>
+        <div class="discount">
+          <span class="percent">−20%</span>
+          <h3>Последние места</h3>
+          <p>Горящие туры с ограниченным количеством мест.</p>
+        </div>
+        <div class="discount">
+          <span class="percent">Бонус</span>
+          <h3>Постоянным клиентам</h3>
+          <p>Персональные предложения и приоритетный подбор.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section section-pink">
+    <div class="container">
+      <h2 class="section-title">Отзывы</h2>
+      <div class="reviews">
+        <blockquote>
+          <p>«Анна быстро подобрала тур в Турцию, объяснила все нюансы и помогла с документами. Отдых прошёл отлично!»</p>
+          <footer>— Марина, Москва</footer>
+        </blockquote>
+        <blockquote>
+          <p>«Очень удобно, что не нужно самому часами сравнивать сайты. Предложила несколько удачных вариантов по бюджету.»</p>
+          <footer>— Дмитрий, Санкт-Петербург</footer>
+        </blockquote>
+        <blockquote>
+          <p>«Заказывали семейную поездку в Египет. Всё было понятно, спокойно и вовремя. Рекомендую!»</p>
+          <footer>— Ольга и семья</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="section">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">Контакты</h2>
+        <p class="section-sub">Напишите мне — обсудим вашу идеальную поездку.</p>
+        <ul class="contacts">
+          <li><strong>Телефон:</strong> <a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+          <li><strong>Telegram:</strong> <a href="https://t.me/username" target="_blank" rel="noopener">@username</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/70000000000" target="_blank" rel="noopener">Написать в WhatsApp</a></li>
+          <li><strong>E-mail:</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><strong>График:</strong> ежедневно, 10:00–20:00</li>
+        </ul>
+      </div>
+      <form id="order" class="form" novalidate>
+        <h2>Форма заказа</h2>
+        <label>
+          Имя
+          <input type="text" name="name" required placeholder="Как вас зовут?">
+        </label>
+        <label>
+          Телефон или Telegram
+          <input type="text" name="contact" required placeholder="+7 ... или @username">
+        </label>
+        <label>
+          Направление
+          <input type="text" name="destination" placeholder="Например: Турция, Дубай, Мальдивы">
+        </label>
+        <div class="form-row">
+          <label>
+            Дата вылета
+            <input type="date" name="date">
+          </label>
+          <label>
+            Бюджет
+            <input type="text" name="budget" placeholder="Например: до 150 000 ₽">
+          </label>
+        </div>
+        <label>
+          Комментарий
+          <textarea name="message" rows="4" placeholder="Количество человек, пожелания, preferred отель и т. д."></textarea>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" name="consent" required>
+          <span>Согласен(на) на обработку персональных данных</span>
+        </label>
+        <button type="submit" class="btn btn-full">Отправить заявку</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year"></span> Анна Смирнова — тревел-агент. Все права защищены.</p>
+    <p>Сайт-визитка. Информация не является публичной офертой.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
