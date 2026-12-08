@@ -1,10 +1,10 @@
 :root{
-  --pink:#ffd6e4;
-  --pink-strong:#ff8fb1;
-  --aqua:#bff3ef;
-  --aqua-strong:#3ec8bd;
-  --ink:#2b2b3a;
-  --muted:#6c6c7d;
+ --pink:#ece4ff;
+--pink-strong:#8f7bff;
+--aqua:#f3f0ff;
+--aqua-strong:#7a5cff;
+--ink:#2f2b3a;
+--muted:#6f6a7d;
   --white:#fff;
   --radius:22px;
   --shadow:0 18px 45px rgba(43,43,58,.09);
