@@ -1,13 +1,13 @@
 :root{
---pink:#ffd6e4;
---pink-strong:#ff8fb1;
---aqua:#bff3ef;
---aqua-strong:#3ec8bd;
---ink:#2b2b3a;
---muted:#6c6c7d;
+  --pink:#e2d4ff;
+  --pink-strong:#7c4dff;
+  --aqua:#fff0a3;
+  --aqua-strong:#e5a800;
+  --ink:#241a4d;
+  --muted:#645a85;
   --white:#fff;
   --radius:22px;
-  --shadow:0 18px 45px rgba(43,43,58,.09);
+  --shadow:0 18px 45px rgba(36,26,77,.12);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
