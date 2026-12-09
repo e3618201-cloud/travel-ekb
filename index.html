@@ -249,5 +249,27 @@
 </footer>
 
 <script src="script.js"></script>
+  <script>
+(function () {
+  var form = document.querySelector('form[action*="formspree"]') || document.querySelector('form');
+  if (form && !form.querySelector('input[name="consent"]')) {
+    var label = document.createElement('label');
+    label.style.cssText = 'display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.4;margin:12px 0;text-align:left';
+    label.innerHTML =
+      '<input type="checkbox" name="consent" required style="margin-top:3px;width:auto"> ' +
+      '<span>Я согласен(на) на обработку персональных данных и ознакомлен(а) с ' +
+      '<a href="privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a></span>';
+    var btn = form.querySelector('button[type="submit"], input[type="submit"], button');
+    if (btn) { btn.parentNode.insertBefore(label, btn); } else { form.appendChild(label); }
+  }
+  var footer = document.querySelector('footer');
+  if (footer && !footer.querySelector('a[href="privacy.html"]')) {
+    var p = document.createElement('p');
+    p.style.cssText = 'text-align:center;font-size:14px;margin-top:10px';
+    p.innerHTML = '<a href="privacy.html">Политика конфиденциальности</a>';
+    footer.appendChild(p);
+  }
+})();
+</script>
 </body>
 </html>
